@@ -1,0 +1,17 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Stacked Bricks / Isometric Cubes Icon representing 99 Bricks -->
+  <!-- Bottom Left Cube -->
+  <path d="M26 42L38 48L26 54L14 48Z" fill="#ffffff" />
+  <path d="M14 48L14 58L26 64L26 54Z" fill="#cbd5e1" />
+  <path d="M26 54L26 64L38 58L38 48Z" fill="#fbbf24" />
+  
+  <!-- Bottom Right Cube -->
+  <path d="M54 42L66 48L54 54L42 48Z" fill="#ffffff" />
+  <path d="M42 48L42 58L54 64L54 54Z" fill="#cbd5e1" />
+  <path d="M54 54L54 64L66 58L66 48Z" fill="#fbbf24" />
+  
+  <!-- Top Middle Cube -->
+  <path d="M40 24L52 30L40 36L28 30Z" fill="#ffffff" />
+  <path d="M28 30L28 40L40 46L40 36Z" fill="#94a3b8" />
+  <path d="M40 36L40 46L52 40L52 30Z" fill="#fbbf24" />
+</svg>
